@@ -62,7 +62,7 @@
       {
         id: 'lv-lax', direction: 'Internal', airline: 'EL AL', flightNumber: 'LY 4479',
         from: 'Las Vegas (LAS)', to: 'Los Angeles (LAX)', date: 'Monday, 04/01/2027',
-        depart: '09:10', arrive: '10:26', duration: 'About 1h 16m',
+        depart: '09:56', arrive: '11:14', duration: 'About 1h 18m',
         status: 'Confirmed', note: 'Short internal hop from Las Vegas to Los Angeles on the morning of the return day, before the flight home.'
       },
       {
@@ -239,8 +239,8 @@
 
       day(18, '04/01', 'Monday, 04/01/2027', 'Flying home', 'Las Vegas > Los Angeles > Tel Aviv',
         'Return day: drop the van in Vegas, an internal flight to Los Angeles, and a direct flight to Tel Aviv.',
-        [['06:00', 'Return rental van', 'Drop the Alamo van in Las Vegas by 07:00.', '🚗'], ['07:00', 'Check in for LY4479', 'Security for the internal flight.', '🛫'], ['09:10', 'Flight to Los Angeles', 'LAS to LAX, about an hour and a quarter.', '✈️'], ['14:00', 'Flight LY6 to Tel Aviv', 'Direct flight home, landing 05/01.', '🛬']],
-        ['Confirm the van drop-off location (Las Vegas, 7135 Gilespie St) ahead of time.', 'The gap between landing at LAX (10:26) and departure (14:00) - make sure there is enough time for the transfer.', 'Keep passports and boarding passes handy.'],
+        [['06:00', 'Return rental van', 'Drop the Alamo van in Las Vegas by 07:00.', '🚗'], ['07:00', 'Check in for LY4479', 'Security for the internal flight.', '🛫'], ['09:56', 'Flight to Los Angeles', 'LAS to LAX, about an hour and a quarter.', '✈️'], ['14:00', 'Flight LY6 to Tel Aviv', 'Direct flight home, landing 05/01.', '🛬']],
+        ['Confirm the van drop-off location (Las Vegas, 7135 Gilespie St) ahead of time.', 'The gap between landing at LAX (11:14) and departure (14:00) is about 2h45 - make sure there is enough time for the transfer.', 'Keep passports and boarding passes handy.'],
         ['Harry Reid International Airport Las Vegas', 'Los Angeles International Airport'], { duration: 'Flight day', walking: 'A little', weather: { label: 'Las Vegas weather', href: wx.lv } })
     ],
     useful: {
