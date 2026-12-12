@@ -279,6 +279,21 @@
       { id: 'doc-car', title: 'Rental cars (Avis + Alamo)', category: 'Transport', status: 'Confirmed', note: 'Car 1 (Avis): LAX to San Diego Airport, 18/12 06:30 - 25/12 10:00. Car 2 (Alamo): fullsize van, Phoenix to Las Vegas, 25/12 13:30 - 04/01 07:00.', href: '' },
       { id: 'doc-insurance', title: 'Travel insurance - Harel', category: 'Documents', status: 'To update', note: 'Harel travel health insurance, Ganam family. The policy details for this trip are to be updated. 24h Harel emergency hotline.', href: '' }
     ],
+    sharedExpenses: {
+      note: 'Costs shared between the Ganam and Romano families. Each family\'s own flights, insurance and personal costs are not included.',
+      items: [
+        { item: 'Alamo van (Phoenix to Las Vegas)', total: '$1,714', paidBy: 'Ganam (on pickup)' },
+        { item: 'Sedona Airbnb (2 nights)', total: '$1,584.17', paidBy: 'Romano' },
+        { item: 'AutoCamp Zion (3 nights)', total: '$1,466', paidBy: 'Ganam (on arrival)' },
+        { item: 'The Wizard of Oz at Sphere', total: '$1,303.50', paidBy: 'Romano' },
+        { item: 'Club Wyndham, Las Vegas (3 nights)', total: '$1,170', paidBy: 'Ganam' },
+        { item: 'Page Airbnb (2 nights)', total: '$1,049.40', paidBy: 'Romano' },
+        { item: 'Backstreet Boys at Sphere', total: '$936.50', paidBy: 'Romano' },
+        { item: 'Lower Antelope Canyon', total: '$802', paidBy: 'Romano' }
+      ],
+      total: '$10,025.57',
+      summary: 'Paid so far: Romano $5,675.57, Ganam $4,350 (incl. Zion and the van on site). After the agreed splits, Ganam owes Romano about $590.58 to settle up.'
+    },
     attractions: [
       { id: 'a-universal', name: 'Universal Studios Hollywood', category: 'Los Angeles', desc: 'Movie park and the Studio Tour backlot in Los Angeles.', maps: map('Universal Studios Hollywood') },
       { id: 'a-disneyland', name: 'Disneyland (Anaheim)', category: 'Los Angeles', desc: 'The classic theme park, near Los Angeles.', maps: map('Disneyland Park Anaheim') },
