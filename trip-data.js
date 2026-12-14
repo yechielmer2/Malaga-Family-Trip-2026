@@ -141,11 +141,11 @@
         ['Do not over-plan on landing day - jet lag is real; Griffith is optional and low-effort (mostly drive up and look).', 'Griffith Observatory is free; the building is closed Mondays but the grounds/views are always open. Dec 18 is a Friday, so it is open (from noon).', 'Make sure to have a car seat/booster for the kids in the rental.'],
         ['Los Angeles International Airport', 'Park Plaza Lodge Hotel Los Angeles', 'Griffith Observatory'], { duration: 'Flight & arrival day', walking: 'Very little', weather: { label: 'Los Angeles weather', href: wx.la }, places: ['Griffith Observatory'] }),
 
-      day(2, '19/12', 'Saturday, 19/12/2026', 'Universal Studios Hollywood', 'Los Angeles > Universal Studios Hollywood',
-        'A full day at Universal Studios Hollywood, built around the movie-set experiences: the famous Studio Tour through the real backlot, live shows and immersive worlds - rather than the thrill coasters.',
-        [['08:30', 'Arrive at opening', 'Get there early and head to the Studio Tour before the lines build.', '🎬'], ['09:00', 'Studio Tour', 'Tram ride through the working backlot and real movie sets (the plane-crash set, Bates Motel, Jaws and more).', '🎥'], ['12:00', 'Lunch', 'A break in the park or at CityWalk.', '🍔'], ['13:30', 'Shows and immersive worlds', 'WaterWorld live stunt show, the Special Effects show, and the Harry Potter and Super Nintendo World lands.', '✨'], ['17:00', 'Easy finish', 'A last walk and back to the hotel.', '🌆']],
-        ['The Studio Tour is the highlight for movie-set fans - do it first thing, before the lines.', 'Movie-set style over coasters: the WaterWorld stunt show, the Special Effects show, Hogwarts castle and Super Nintendo World. Transformers and King Kong (inside the tour) are immersive simulators, not coasters.', 'If you are skipping thrill rides, you can pass on Revenge of the Mummy (an indoor coaster).', 'Universal fills a full day. Buy tickets ahead and check for holiday-season crowds.'],
-        ['Park Plaza Lodge Hotel Los Angeles', 'Universal Studios Hollywood'], { duration: 'Full day', walking: 'A lot', weather: { label: 'Los Angeles weather', href: wx.la }, places: ['Universal CityWalk Hollywood'] }),
+      day(2, '19/12', 'Saturday, 19/12/2026', 'Los Angeles: optional attractions', 'Los Angeles - pick what suits the day',
+        'A flexible LA day: choose from a few family-friendly attractions depending on energy and the weather.',
+        [['10:00', 'California Science Center', 'Exposition Park; free general admission, home of the Space Shuttle Endeavour.', '🚀'], ['12:30', 'Lunch', 'Around Exposition Park.', '🍔'], ['13:30', 'Natural History Museum', 'Right next door in Exposition Park - dinosaurs and more.', '🦖'], ['15:30', 'Or: Battleship USS Iowa', 'A WWII battleship museum at the LA Waterfront (San Pedro), about 30 min south.', '⚓']],
+        ['The California Science Center and the Natural History Museum are neighbors in Exposition Park - easy to pair in one visit.', 'California Science Center general admission is free (IMAX / special exhibits cost extra); check Space Shuttle Endeavour viewing.', 'Battleship USS Iowa is a separate trip to the San Pedro waterfront - pick it instead of the museums if the kids prefer ships.'],
+        ['California Science Center Los Angeles', 'Natural History Museum of Los Angeles County', 'Battleship USS Iowa Museum San Pedro'], { duration: 'Flexible day', walking: 'Moderate', badge: 'Flexible', weather: { label: 'Los Angeles weather', href: wx.la }, places: ['California Science Center Los Angeles', 'Natural History Museum of Los Angeles County', 'Battleship USS Iowa Museum San Pedro'] }),
 
       day(3, '20/12', 'Sunday, 20/12/2026', 'Moving to San Diego', 'Los Angeles > San Diego - Romano family',
         'Check out of the LA hotel and drive south to San Diego (about two hours) to stay with the Romano family.',
@@ -295,7 +295,9 @@
       summary: 'Paid so far: Romano $5,675.57, Ganam $4,350 (incl. Zion and the van on site). After the agreed splits, Ganam owes Romano about $590.58 to settle up.'
     },
     attractions: [
-      { id: 'a-universal', name: 'Universal Studios Hollywood', category: 'Los Angeles', desc: 'Movie park and the Studio Tour backlot in Los Angeles.', maps: map('Universal Studios Hollywood') },
+      { id: 'a-sciencecenter', name: 'California Science Center', category: 'Los Angeles', desc: 'Free science museum in Exposition Park; home of the Space Shuttle Endeavour.', maps: map('California Science Center Los Angeles') },
+      { id: 'a-nhm', name: 'Natural History Museum of LA County', category: 'Los Angeles', desc: 'Dinosaurs and more, next to the Science Center in Exposition Park.', maps: map('Natural History Museum of Los Angeles County') },
+      { id: 'a-iowa', name: 'Battleship USS Iowa', category: 'Los Angeles', desc: 'WWII battleship museum at the LA Waterfront in San Pedro.', maps: map('Battleship USS Iowa Museum San Pedro') },
       { id: 'a-disneyland', name: 'Disneyland (Anaheim)', category: 'Los Angeles', desc: 'The classic theme park, near Los Angeles.', maps: map('Disneyland Park Anaheim') },
       { id: 'a-santamonica', name: 'Santa Monica Pier', category: 'Los Angeles', desc: 'A pier with a Ferris wheel and beach in LA.', maps: map('Santa Monica Pier') },
       { id: 'a-griffith', name: 'Griffith Observatory', category: 'Los Angeles', desc: 'An observatory with a view of the Hollywood sign.', maps: map('Griffith Observatory') },
@@ -333,7 +335,9 @@
     mapPoints: [
       { name: 'LAX airport', type: 'attraction', coords: [33.9416, -118.4085], maps: map('Los Angeles International Airport') },
       { name: 'Park Plaza Lodge - hotel 18-20/12', type: 'hotel', coords: [34.0555, -118.3620], maps: map('Park Plaza Lodge Hotel Los Angeles') },
-      { name: 'Universal Studios Hollywood', type: 'attraction', coords: [34.1381, -118.3534], maps: map('Universal Studios Hollywood') },
+      { name: 'California Science Center', type: 'attraction', coords: [34.0156, -118.2869], maps: map('California Science Center Los Angeles') },
+      { name: 'Natural History Museum of LA County', type: 'attraction', coords: [34.0176, -118.2884], maps: map('Natural History Museum of Los Angeles County') },
+      { name: 'Battleship USS Iowa', type: 'attraction', coords: [33.7421, -118.2760], maps: map('Battleship USS Iowa Museum San Pedro') },
       { name: 'Griffith Observatory', type: 'attraction', coords: [34.1184, -118.3004], maps: map('Griffith Observatory') },
       { name: 'Romano family home - San Diego', type: 'hotel', coords: [32.7157, -117.1611], maps: map('San Diego CA') },
       { name: 'San Diego Zoo', type: 'attraction', coords: [32.7353, -117.1490], maps: map('San Diego Zoo') },
