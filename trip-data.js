@@ -335,6 +335,7 @@
       { name: 'LAX airport', type: 'attraction', coords: [33.9416, -118.4085], maps: map('Los Angeles International Airport') },
       { name: 'Park Plaza Lodge - hotel 18-20/12', type: 'hotel', coords: [34.0555, -118.3620], maps: map('Park Plaza Lodge Hotel Los Angeles') },
       { name: 'Universal Studios Hollywood', type: 'attraction', coords: [34.1381, -118.3534], maps: map('Universal Studios Hollywood') },
+      { name: 'Griffith Observatory', type: 'attraction', coords: [34.1184, -118.3004], maps: map('Griffith Observatory') },
       { name: 'Romano family home - San Diego', type: 'hotel', coords: [32.7157, -117.1611], maps: map('San Diego CA') },
       { name: 'San Diego Zoo', type: 'attraction', coords: [32.7353, -117.1490], maps: map('San Diego Zoo') },
       { name: 'Balboa Park', type: 'attraction', coords: [32.7341, -117.1446], maps: map('Balboa Park San Diego') },
