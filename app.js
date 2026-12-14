@@ -305,6 +305,9 @@
   function dayPage(id) {
     const day = state.days.find(d => d.id === id);
     if (!day) return appShell('<div class="empty">Day not found.</div>');
+    const idx = state.days.findIndex(d => d.id === id);
+    const prev = state.days[idx - 1];
+    const next = state.days[idx + 1];
     return appShell(`
       <section class="day-hero" data-tone="${esc(day.tone)}">
         <button class="back-btn" data-go="days">← All days</button>
@@ -333,6 +336,11 @@
           <article class="card"><div class="mini-label">Good to know</div><h3>Tips for today</h3><ul class="tip-list">${day.tips.map(t => `<li>${esc(t)}</li>`).join('')}</ul></article>
           ${day.navigation.legs.length ? `<article class="card"><div class="mini-label">Stops</div><h3>Navigate to each stop</h3><div class="nav-links" style="margin-top:12px">${day.navigation.legs.map(l => navLeg(l)).join('')}</div></article>` : ''}
         </div>
+      </section>
+
+      <section class="section day-pager">
+        ${prev ? `<button class="btn btn-soft" data-go="${esc(prev.id)}">← Day ${prev.number} · ${esc(prev.shortDate)}</button>` : '<span></span>'}
+        ${next ? `<button class="btn btn-soft" data-go="${esc(next.id)}">Day ${next.number} · ${esc(next.shortDate)} →</button>` : '<span></span>'}
       </section>
     `);
   }

@@ -1,6 +1,6 @@
-const CACHE = 'us-2026-v44';
+const CACHE = 'us-2026-v45';
 const APP_SHELL = [
-  '/', '/index.html', '/styles.css?v=44', '/trip-data.js?v=44', '/app.js?v=44',
+  '/', '/index.html', '/styles.css?v=45', '/trip-data.js?v=45', '/app.js?v=45',
   '/manifest.webmanifest', '/assets/icon.svg'
 ];
 
