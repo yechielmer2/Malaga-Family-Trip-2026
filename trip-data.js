@@ -137,9 +137,9 @@
     days: [
       day(1, '18/12', 'Friday, 18/12/2026', 'Landing in Los Angeles', 'LAX > car > Park Plaza Lodge',
         'Arrival day: morning landing, car pickup, hotel check-in and an easy settling-in day after a long flight.',
-        [['06:00', 'Land at LAX', 'Immigration, baggage claim and getting organized.', '🛬'], ['06:30', 'Pick up rental car', 'Collect the first rental car and leave the airport.', '🚗'], ['09:00', 'Breakfast and settle in', 'Early check-in or drop bags at Park Plaza Lodge.', '🥞'], ['16:00', 'Easy day', 'Recover from the flight, grab basic groceries, early night.', '😴']],
-        ['Do not plan a big attraction on landing day - jet lag is real.', 'Make sure to have a car seat/booster for the kids in the rental.', 'Check the car and photograph its condition before leaving the airport.'],
-        ['Los Angeles International Airport', 'Park Plaza Lodge Hotel Los Angeles'], { duration: 'Flight & arrival day', walking: 'Very little', weather: { label: 'Los Angeles weather', href: wx.la } }),
+        [['06:00', 'Land at LAX', 'Immigration, baggage claim and getting organized.', '🛬'], ['06:30', 'Pick up rental car', 'Collect the first rental car and leave the airport.', '🚗'], ['09:00', 'Breakfast and settle in', 'Early check-in or drop bags at Park Plaza Lodge.', '🥞'], ['13:00', 'Rest and groceries', 'Nap off the flight, grab basic supplies.', '😴'], ['16:30', 'Optional: Griffith Observatory', 'If you have the energy - an easy drive up for sunset city and Hollywood-sign views.', '🔭']],
+        ['Do not over-plan on landing day - jet lag is real; Griffith is optional and low-effort (mostly drive up and look).', 'Griffith Observatory is free; the building is closed Mondays but the grounds/views are always open. Dec 18 is a Friday, so it is open (from noon).', 'Make sure to have a car seat/booster for the kids in the rental.'],
+        ['Los Angeles International Airport', 'Park Plaza Lodge Hotel Los Angeles', 'Griffith Observatory'], { duration: 'Flight & arrival day', walking: 'Very little', weather: { label: 'Los Angeles weather', href: wx.la }, places: ['Griffith Observatory'] }),
 
       day(2, '19/12', 'Saturday, 19/12/2026', 'Universal Studios Hollywood', 'Los Angeles > Universal Studios Hollywood',
         'A full day at Universal Studios Hollywood, built around the movie-set experiences: the famous Studio Tour through the real backlot, live shows and immersive worlds - rather than the thrill coasters.',
