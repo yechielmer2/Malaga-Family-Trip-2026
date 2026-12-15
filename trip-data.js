@@ -261,12 +261,12 @@
         document: ''
       },
       weather: [
-        { name: 'Los Angeles', dates: '18/12 - 20/12', note: 'Mild winter, cool nights', href: wx.la, coords: [34.05, -118.24], expHigh: 19, expLow: 9 },
-        { name: 'San Diego', dates: '20/12 - 25/12', note: 'Pleasant by day, cool in the evening', href: wx.sd, coords: [32.72, -117.16], expHigh: 18, expLow: 11 },
-        { name: 'Sedona', dates: '25/12 - 27/12', note: 'Cool days, freezing nights (~4,300 ft)', href: wx.sedona, coords: [34.87, -111.76], expHigh: 13, expLow: 2 },
-        { name: 'Page', dates: '27/12 - 29/12', note: 'Cold high desert, chilly canyon mornings', href: wx.page, coords: [36.91, -111.46], expHigh: 8, expLow: -2 },
-        { name: 'Zion', dates: '29/12 - 01/01', note: 'Forecast 29-30/12: overcast, milder (~15/6C); 31/12-01/01 not yet in range. Still pack for cold and possible ice', href: wx.zion, coords: [37.20, -112.99], expHigh: 10, expLow: -1 },
-        { name: 'Las Vegas', dates: '01/01 - 04/01', note: 'Cold in winter, especially at night', href: wx.lv, coords: [36.11, -115.17], expHigh: 14, expLow: 4 }
+        { name: 'Los Angeles', dates: '18/12 - 20/12', note: 'Forecast: warm and mostly sunny, no rain', href: wx.la, coords: [34.05, -118.24], expHigh: 24, expLow: 16 },
+        { name: 'San Diego', dates: '20/12 - 25/12', note: 'Forecast: mild; brief drizzle 21-22/12, otherwise mostly clear', href: wx.sd, coords: [32.72, -117.16], expHigh: 21, expLow: 10 },
+        { name: 'Sedona', dates: '25/12 - 27/12', note: 'Forecast: cool days, freezing nights, dry', href: wx.sedona, coords: [34.87, -111.76], expHigh: 15, expLow: -1 },
+        { name: 'Page', dates: '27/12 - 29/12', note: 'Forecast: cold high desert, overcast, chilly mornings', href: wx.page, coords: [36.91, -111.46], expHigh: 9, expLow: -1 },
+        { name: 'Zion', dates: '29/12 - 01/01', note: 'Forecast 29-30/12: overcast, mild (~15/6C); 31/12-01/01 not yet in range - pack for cold and possible ice', href: wx.zion, coords: [37.20, -112.99], expHigh: 15, expLow: 6 },
+        { name: 'Las Vegas', dates: '01/01 - 04/01', note: 'Not yet in forecast range (beyond 16 days); showing winter normals - recheck ~20/12', href: wx.lv, coords: [36.11, -115.17], expHigh: 14, expLow: 4 }
       ]
     },
     documents: [
