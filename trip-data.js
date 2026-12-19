@@ -143,9 +143,9 @@
 
       day(2, '19/12', 'Saturday, 19/12/2026', 'Los Angeles: optional attractions', 'Los Angeles - pick what suits the day',
         'A flexible LA day: choose from a few family-friendly attractions depending on energy and the weather.',
-        [['10:00', 'California Science Center', 'Exposition Park; free general admission, home of the Space Shuttle Endeavour.', '🚀'], ['12:30', 'Lunch', 'Around Exposition Park.', '🍔'], ['13:30', 'Natural History Museum', 'Right next door in Exposition Park - dinosaurs and more.', '🦖'], ['15:30', 'Or: Battleship USS Iowa', 'A WWII battleship museum at the LA Waterfront (San Pedro), about 30 min south.', '⚓'], ['16:30', 'Griffith Observatory for sunset', 'Drive up before sunset (~16:50) for city and Hollywood-sign views; building open late.', '🔭']],
-        ['The California Science Center and the Natural History Museum are neighbors in Exposition Park - easy to pair in one visit.', 'California Science Center general admission is free (IMAX / special exhibits cost extra); check Space Shuttle Endeavour viewing.', 'Battleship USS Iowa is a separate trip to the San Pedro waterfront - pick it instead of the museums if the kids prefer ships.', 'Griffith Observatory is free and best right at sunset; arrive a bit early as the hilltop lot fills up.'],
-        ['California Science Center Los Angeles', 'Natural History Museum of Los Angeles County', 'Battleship USS Iowa Museum San Pedro', 'Griffith Observatory'], { duration: 'Flexible day', walking: 'Moderate', badge: 'Flexible', weather: { label: 'Los Angeles weather', href: wx.la }, places: ['California Science Center Los Angeles', 'Natural History Museum of Los Angeles County', 'Battleship USS Iowa Museum San Pedro', 'Griffith Observatory'] }),
+        [['10:00', 'California Science Center', 'Exposition Park; free general admission, home of the Space Shuttle Endeavour.', '🚀'], ['12:30', 'Lunch', 'Around Exposition Park.', '🍔'], ['13:30', 'Natural History Museum', 'Right next door in Exposition Park - dinosaurs and more.', '🦖'], ['16:30', 'Griffith Observatory for sunset', 'Drive up before sunset (~16:50) for city and Hollywood-sign views; building open late.', '🔭']],
+        ['The California Science Center and the Natural History Museum are neighbors in Exposition Park - easy to pair in one visit.', 'California Science Center general admission is free (IMAX / special exhibits cost extra); check Space Shuttle Endeavour viewing.', 'Griffith Observatory is free and best right at sunset; arrive a bit early as the hilltop lot fills up.'],
+        ['California Science Center Los Angeles', 'Natural History Museum of Los Angeles County', 'Griffith Observatory'], { duration: 'Flexible day', walking: 'Moderate', badge: 'Flexible', weather: { label: 'Los Angeles weather', href: wx.la }, places: ['California Science Center Los Angeles', 'Natural History Museum of Los Angeles County', 'Griffith Observatory'] }),
 
       day(3, '20/12', 'Sunday, 20/12/2026', 'Moving to San Diego', 'Los Angeles > San Diego - Romano family',
         'Check out of the LA hotel and drive south to San Diego (about two hours) to stay with the Romano family.',
@@ -297,7 +297,6 @@
     attractions: [
       { id: 'a-sciencecenter', name: 'California Science Center', category: 'Los Angeles', desc: 'Free science museum in Exposition Park; home of the Space Shuttle Endeavour.', maps: map('California Science Center Los Angeles') },
       { id: 'a-nhm', name: 'Natural History Museum of LA County', category: 'Los Angeles', desc: 'Dinosaurs and more, next to the Science Center in Exposition Park.', maps: map('Natural History Museum of Los Angeles County') },
-      { id: 'a-iowa', name: 'Battleship USS Iowa', category: 'Los Angeles', desc: 'WWII battleship museum at the LA Waterfront in San Pedro.', maps: map('Battleship USS Iowa Museum San Pedro') },
       { id: 'a-ovation', name: 'Ovation Hollywood', category: 'Los Angeles', desc: 'Shopping and entertainment complex on Hollywood Blvd, by the Dolby Theatre and Walk of Fame.', maps: map('Ovation Hollywood') },
       { id: 'a-waxmuseum', name: 'Hollywood Wax Museum', category: 'Los Angeles', desc: 'Wax figures of film and TV stars on Hollywood Blvd.', maps: map('Hollywood Wax Museum Los Angeles') },
       { id: 'a-mazeofmirrors', name: "Hannah's Maze of Mirrors", category: 'Los Angeles', desc: 'Mirror maze at the Hollywood Wax Museum entertainment center.', maps: map('Hannahs Maze of Mirrors Hollywood') },
@@ -341,7 +340,6 @@
       { name: 'Park Plaza Lodge - hotel 18-20/12', type: 'hotel', coords: [34.0555, -118.3620], maps: map('Park Plaza Lodge Hotel Los Angeles') },
       { name: 'California Science Center', type: 'attraction', coords: [34.0156, -118.2869], maps: map('California Science Center Los Angeles') },
       { name: 'Natural History Museum of LA County', type: 'attraction', coords: [34.0176, -118.2884], maps: map('Natural History Museum of Los Angeles County') },
-      { name: 'Battleship USS Iowa', type: 'attraction', coords: [33.7421, -118.2760], maps: map('Battleship USS Iowa Museum San Pedro') },
       { name: 'Griffith Observatory', type: 'attraction', coords: [34.1184, -118.3004], maps: map('Griffith Observatory') },
       { name: 'The Grove', type: 'attraction', coords: [34.0722, -118.3576], maps: map('The Grove Los Angeles') },
       { name: 'Ovation Hollywood', type: 'attraction', coords: [34.1019, -118.3390], maps: map('Ovation Hollywood') },
