@@ -161,9 +161,9 @@
 
       day(5, '22/12', 'Tuesday, 22/12/2026', 'Beaches and La Jolla', 'San Diego base',
         'An easy beach day: La Jolla with the sea lions, and the famous Coronado Beach.',
-        [['10:00', 'La Jolla Cove', 'A beautiful cove with seals and sea lions.', '🦭'], ['13:00', 'Lunch', 'A restaurant with a sea view.', '🦞'], ['15:30', 'Coronado Beach', 'A wide beach with golden sand and a historic hotel.', '🏖️']],
-        ['The sea is cold in December - mostly a beach walk, not swimming.', 'La Jolla: keep your distance from the seals.', 'Parking in Coronado is limited - arrive early.'],
-        ['La Jolla Cove', 'Coronado Beach San Diego'], { duration: 'Full day', walking: 'Moderate', tone: 'sea', weather: { label: 'San Diego weather', href: wx.sd } }),
+        [['10:00', 'La Jolla Cove', 'A beautiful cove with seals and sea lions.', '🦭'], ['12:30', 'Lunch', 'A bite near the water.', '🦞'], ['14:00', 'USS Midway Museum', 'Tour the historic aircraft carrier on the downtown waterfront.', '✈️'], ['16:30', 'Coronado Beach', 'A wide beach with golden sand and a historic hotel.', '🏖️']],
+        ['The sea is cold in December - mostly a beach walk, not swimming.', 'USS Midway is on the downtown Embarcadero, roughly between La Jolla and Coronado; allow 2-3 hours and drop it if the day feels full.', 'Parking in Coronado is limited - arrive early.'],
+        ['La Jolla Cove', 'USS Midway Museum San Diego', 'Coronado Beach San Diego'], { duration: 'Full day', walking: 'Moderate', tone: 'sea', weather: { label: 'San Diego weather', href: wx.sd } }),
 
       day(6, '23/12', 'Wednesday, 23/12/2026', 'SeaWorld San Diego', 'San Diego base',
         'A theme-park day for the kids at SeaWorld San Diego: marine shows, animal exhibits and family rides.',
@@ -353,6 +353,7 @@
       { name: 'Balboa Park', type: 'attraction', coords: [32.7341, -117.1446], maps: map('Balboa Park San Diego') },
       { name: 'La Jolla Cove', type: 'attraction', coords: [32.8508, -117.2713], maps: map('La Jolla Cove') },
       { name: 'Coronado Beach', type: 'attraction', coords: [32.6859, -117.1831], maps: map('Coronado Beach San Diego') },
+      { name: 'USS Midway Museum', type: 'attraction', coords: [32.7137, -117.1751], maps: map('USS Midway Museum') },
       { name: 'USS Midway Museum', type: 'attraction', coords: [32.7137, -117.1751], maps: map('USS Midway Museum') },
       { name: 'Phoenix Sky Harbor Airport', type: 'attraction', coords: [33.4342, -112.0116], maps: map('Phoenix Sky Harbor Airport') },
       { name: 'Sedona - overnight 25-27/12', type: 'hotel', coords: [34.8697, -111.7610], maps: map('Sedona AZ') },
