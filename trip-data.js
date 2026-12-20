@@ -27,7 +27,10 @@
     tips,
     navigation: {
       full: navPoints.length > 1 ? route(...navPoints) : map(navPoints[0]),
-      legs: navPoints.concat(options.places || []).map(point => {
+      legs: navPoints.concat(options.places || []).filter((point, i, arr) => {
+        const label = typeof point === 'string' ? point : point.label;
+        return arr.findIndex(q => (typeof q === 'string' ? q : q.label) === label) === i;
+      }).map(point => {
         const p = typeof point === 'string' ? { label: point } : point;
         return { label: p.label, sub: 'Navigate', waze: p.waze || waze(p.label), maps: p.maps || map(p.label) };
       })
@@ -143,7 +146,7 @@
 
       day(2, '19/12', 'Saturday, 19/12/2026', 'Los Angeles: optional attractions', 'Los Angeles - pick what suits the day',
         'A flexible LA day: choose from a few family-friendly attractions depending on energy and the weather.',
-        [['10:00', 'California Science Center', 'Home of the Space Shuttle Endeavour; free general admission. Spent the day here until 17:00.', '🚀'], ['12:30', 'Lunch', 'Around Exposition Park.', '🍔']],
+        [['09:00', 'Dunkin Donuts', 'Coffee and donuts before the museum.', '🍩'], ['10:00', 'California Science Center', 'Home of the Space Shuttle Endeavour; free general admission. Spent the day here until 17:00.', '🚀'], ['12:30', 'Quick lunch at the CSC food court', 'A fast bite inside the Science Center.', '🍔'], ['18:00', 'Haagen-Dazs at The Grove', 'Ice cream at The Grove, then back to the hotel.', '🍦']],
         ['The California Science Center is free (IMAX / special exhibits cost extra); easy to spend most of a day here.'],
         ['California Science Center Los Angeles'], { duration: 'Flexible day', walking: 'Moderate', badge: 'Flexible', weather: { label: 'Los Angeles weather', href: wx.la }, places: ['California Science Center Los Angeles'] }),
 
