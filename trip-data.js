@@ -143,9 +143,9 @@
 
       day(2, '19/12', 'Saturday, 19/12/2026', 'Los Angeles: optional attractions', 'Los Angeles - pick what suits the day',
         'A flexible LA day: choose from a few family-friendly attractions depending on energy and the weather.',
-        [['10:00', 'California Science Center', 'Home of the Space Shuttle Endeavour; free general admission. Spent the day here until 17:00.', '🚀'], ['12:30', 'Lunch', 'Around Exposition Park.', '🍔'], ['16:30', 'Griffith Observatory for sunset', 'Drive up before sunset (~16:50) for city and Hollywood-sign views; building open late.', '🔭']],
-        ['The California Science Center is free (IMAX / special exhibits cost extra); easy to spend most of a day here.', 'Griffith Observatory is free and best right at sunset; arrive a bit early as the hilltop lot fills up.'],
-        ['California Science Center Los Angeles', 'Griffith Observatory'], { duration: 'Flexible day', walking: 'Moderate', badge: 'Flexible', weather: { label: 'Los Angeles weather', href: wx.la }, places: ['California Science Center Los Angeles', 'Griffith Observatory'] }),
+        [['10:00', 'California Science Center', 'Home of the Space Shuttle Endeavour; free general admission. Spent the day here until 17:00.', '🚀'], ['12:30', 'Lunch', 'Around Exposition Park.', '🍔']],
+        ['The California Science Center is free (IMAX / special exhibits cost extra); easy to spend most of a day here.'],
+        ['California Science Center Los Angeles'], { duration: 'Flexible day', walking: 'Moderate', badge: 'Flexible', weather: { label: 'Los Angeles weather', href: wx.la }, places: ['California Science Center Los Angeles'] }),
 
       day(3, '20/12', 'Sunday, 20/12/2026', 'Moving to San Diego', 'Los Angeles > San Diego - Romano family',
         'Check out of the LA hotel and drive south to San Diego (about two hours) to stay with the Romano family.',
