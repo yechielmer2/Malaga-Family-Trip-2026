@@ -149,9 +149,9 @@
 
       day(3, '20/12', 'Sunday, 20/12/2026', 'Moving to San Diego', 'Los Angeles > San Diego - Romano family',
         'Check out of the LA hotel and drive south to San Diego (about two hours) to stay with the Romano family.',
-        [['09:00', 'Check out and pack', 'Leave Park Plaza Lodge.', '🧳'], ['10:00', 'Drive to San Diego', 'About two hours south on I-5.', '🚗'], ['12:30', 'Arrive at the Romano family', 'Settle in, rest and family time.', '🏡'], ['17:00', 'Easy evening', 'Shared meal and getting to know the area.', '🍽️']],
-        ['Coordinate an estimated arrival time with the Romano family.', 'Refuel and take breaks as needed with the kids.', 'Bring a small gift for the hosts.'],
-        ['Park Plaza Lodge Hotel Los Angeles', 'San Diego CA'], { duration: 'Transfer day', walking: 'A little', badge: 'Transfer' }),
+        [['08:30', 'Hollywood Sign viewpoint', 'A morning look at the Hollywood sign before heading south - Lake Hollywood Park gives an easy straight-on view.', '📸'], ['09:30', 'Check out and pack', 'Leave Park Plaza Lodge.', '🧳'], ['10:30', 'Drive to San Diego', 'About two hours south on I-5.', '🚗'], ['13:00', 'Arrive at the Romano family', 'Settle in, rest and family time.', '🏡'], ['17:00', 'Easy evening', 'Shared meal and getting to know the area.', '🍽️']],
+        ['Lake Hollywood Park is a quick, free photo stop with easy street parking; Griffith Observatory is the other classic viewpoint.', 'Coordinate an estimated arrival time with the Romano family.', 'Bring a small gift for the hosts.'],
+        ['Lake Hollywood Park', 'Park Plaza Lodge Hotel Los Angeles', 'San Diego CA'], { duration: 'Transfer day', walking: 'A little', badge: 'Transfer' }),
 
       day(4, '21/12', 'Monday, 21/12/2026', 'San Diego: Zoo and Balboa Park', 'San Diego base',
         'A classic San Diego day: the famous zoo and Balboa Park with its museums and gardens.',
@@ -339,6 +339,7 @@
       { name: 'Park Plaza Lodge - hotel 18-20/12', type: 'hotel', coords: [34.0555, -118.3620], maps: map('Park Plaza Lodge Hotel Los Angeles') },
       { name: 'California Science Center', type: 'attraction', coords: [34.0156, -118.2869], maps: map('California Science Center Los Angeles') },
       { name: 'Griffith Observatory', type: 'attraction', coords: [34.1184, -118.3004], maps: map('Griffith Observatory') },
+      { name: 'Hollywood Sign viewpoint (Lake Hollywood Park)', type: 'attraction', coords: [34.1217, -118.3215], maps: map('Lake Hollywood Park') },
       { name: 'The Grove', type: 'attraction', coords: [34.0722, -118.3576], maps: map('The Grove Los Angeles') },
       { name: 'Ovation Hollywood', type: 'attraction', coords: [34.1019, -118.3390], maps: map('Ovation Hollywood') },
       { name: 'Hollywood Wax Museum', type: 'attraction', coords: [34.1016, -118.3401], maps: map('Hollywood Wax Museum Los Angeles') },
