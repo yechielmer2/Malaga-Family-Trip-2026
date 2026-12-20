@@ -152,9 +152,9 @@
 
       day(3, '20/12', 'Sunday, 20/12/2026', 'Moving to San Diego', 'Los Angeles > San Diego - Romano family',
         'Check out of the LA hotel and drive south to San Diego (about two hours) to stay with the Romano family.',
-        [['08:30', 'Lake Hollywood Park', 'Morning photos with the Hollywood sign.', '📸'], ['09:30', 'Breakfast at Urth Caffe', 'Drove over via Rodeo Drive.', '🥐'], ['11:00', 'Check out and drive to San Diego', 'Back to Park Plaza to check out, then south on I-5 (about two hours).', '🚗'], ['13:30', 'Arrive at the Romano family', 'Settle in, rest and family time.', '🏡'], ['17:00', 'Easy evening', 'Shared meal and getting to know the area.', '🍽️']],
+        [['08:00', 'Checked out of Park Plaza Lodge', 'Bags in the car for the day.', '🧳'], ['08:30', 'Lake Hollywood Park', 'Morning photos with the Hollywood sign.', '📸'], ['09:30', 'Breakfast at Urth Caffe', 'Drove over via Rodeo Drive.', '🥐'], ['11:00', 'Drive to San Diego', 'South on I-5, about two hours.', '🚗'], ['13:30', 'Arrive at the Romano family', 'Settle in, rest and family time.', '🏡'], ['17:00', 'Easy evening', 'Shared meal and getting to know the area.', '🍽️']],
         ['Lake Hollywood Park is a quick, free photo stop with easy street parking.', 'Coordinate an estimated arrival time with the Romano family.', 'Bring a small gift for the hosts.'],
-        ['Lake Hollywood Park', 'Urth Caffe Los Angeles', 'Park Plaza Lodge Hotel Los Angeles', 'San Diego CA'], { duration: 'Transfer day', walking: 'A little', badge: 'Transfer' }),
+        ['Lake Hollywood Park', 'Urth Caffe Los Angeles', 'San Diego CA'], { duration: 'Transfer day', walking: 'A little', badge: 'Transfer' }),
 
       day(4, '21/12', 'Monday, 21/12/2026', 'San Diego: Zoo and Balboa Park', 'San Diego base',
         'A classic San Diego day: the famous zoo and Balboa Park with its museums and gardens.',
