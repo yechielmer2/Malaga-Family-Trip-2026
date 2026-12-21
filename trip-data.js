@@ -162,17 +162,17 @@
         ['USS Midway has a great free audio tour; allow 2-3 hours.', 'Plenty of dining around the Embarcadero and Seaport Village nearby.'],
         ['USS Midway Museum San Diego'], { duration: 'Full day', walking: 'Moderate', weather: { label: 'San Diego weather', href: wx.sd } }),
 
-      day(5, '22/12', 'Tuesday, 22/12/2026', 'Beaches and La Jolla', 'San Diego base',
-        'An easy beach day: La Jolla with the sea lions, and the famous Coronado Beach.',
-        [['10:00', 'La Jolla Cove', 'A beautiful cove with seals and sea lions.', '🦭'], ['13:00', 'Lunch', 'A restaurant with a sea view.', '🦞'], ['15:30', 'Coronado Beach', 'A wide beach with golden sand and a historic hotel.', '🏖️']],
-        ['The sea is cold in December - mostly a beach walk, not swimming.', 'La Jolla: keep your distance from the seals.', 'Parking in Coronado is limited - arrive early.'],
-        ['La Jolla Cove', 'Coronado Beach San Diego'], { duration: 'Full day', walking: 'Moderate', tone: 'sea', weather: { label: 'San Diego weather', href: wx.sd } }),
-
-      day(6, '23/12', 'Wednesday, 23/12/2026', 'SeaWorld San Diego', 'San Diego base',
+      day(5, '22/12', 'Tuesday, 22/12/2026', 'SeaWorld San Diego', 'San Diego base',
         'A theme-park day for the kids at SeaWorld San Diego: marine shows, animal exhibits and family rides.',
         [['09:30', 'Arrive at opening', 'Get there early to beat the lines.', '🐬'], ['13:00', 'Lunch in the park', 'A break and some rest.', '🍟'], ['16:00', 'More shows and rides', 'A final loop before heading back.', '🦈']],
         ['Check the show schedule on arrival and plan around the big shows.', 'Check height/age rules for rides.', 'Buying tickets ahead saves time and money.'],
         ['SeaWorld San Diego'], { duration: 'Full day', walking: 'A lot', weather: { label: 'San Diego weather', href: wx.sd } }),
+
+      day(6, '23/12', 'Wednesday, 23/12/2026', 'Beaches and La Jolla', 'San Diego base',
+        'An easy beach day: La Jolla with the sea lions, and the famous Coronado Beach.',
+        [['10:00', 'La Jolla Cove', 'A beautiful cove with seals and sea lions.', '🦭'], ['13:00', 'Lunch', 'A restaurant with a sea view.', '🦞'], ['15:30', 'Coronado Beach', 'A wide beach with golden sand and a historic hotel.', '🏖️']],
+        ['The sea is cold in December - mostly a beach walk, not swimming.', 'La Jolla: keep your distance from the seals.', 'Parking in Coronado is limited - arrive early.'],
+        ['La Jolla Cove', 'Coronado Beach San Diego'], { duration: 'Full day', walking: 'Moderate', tone: 'sea', weather: { label: 'San Diego weather', href: wx.sd } }),
 
       day(7, '24/12', 'Thursday, 24/12/2026', 'Christmas Eve', 'San Diego - Romano family',
         'Christmas Eve with the Romano family - the family Christmas this year. A relaxed day with a holiday feel, and pack tonight for the early flight tomorrow.',
