@@ -165,7 +165,7 @@
       day(5, '22/12', 'Tuesday, 22/12/2026', 'SeaWorld San Diego', 'San Diego base',
         'A theme-park day for the kids at SeaWorld San Diego: marine shows, animal exhibits and family rides.',
         [['09:30', 'Arrive at opening', 'Get there early to beat the lines.', '🐬'], ['13:00', 'Lunch in the park', 'A break and some rest.', '🍟'], ['16:00', 'More shows and rides', 'A final loop before heading back.', '🦈']],
-        ['Check the show schedule on arrival and plan around the big shows.', 'Check height/age rules for rides.', 'Buying tickets ahead saves time and money.'],
+        ['Check the show schedule on arrival and plan around the big shows.', 'Check height/age rules for rides.', 'Entry was free - no cost for the group.'],
         ['SeaWorld San Diego'], { duration: 'Full day', walking: 'A lot', weather: { label: 'San Diego weather', href: wx.sd } }),
 
       day(6, '23/12', 'Wednesday, 23/12/2026', 'Beaches and La Jolla', 'San Diego base',
