@@ -156,11 +156,11 @@
         ['Lake Hollywood Park is a quick, free photo stop with easy street parking.', 'Coordinate an estimated arrival time with the Romano family.', 'Bring a small gift for the hosts.'],
         ['Lake Hollywood Park', 'Urth Caffe Los Angeles', 'San Diego CA'], { duration: 'Transfer day', walking: 'A little', badge: 'Transfer' }),
 
-      day(4, '21/12', 'Monday, 21/12/2026', 'San Diego: USS Midway and shopping', 'San Diego base',
-        'USS Midway Museum on the downtown waterfront, then some afternoon shopping.',
-        [['11:00', 'USS Midway Museum', 'Tour the aircraft carrier on the downtown waterfront.', '✈️'], ['14:00', 'Lunch', 'Around the Embarcadero.', '🍔'], ['15:30', 'Shopping', 'Some afternoon shopping.', '🛍️']],
-        ['USS Midway has a great free audio tour; allow 2-3 hours.', 'Plenty of dining around the Embarcadero and Seaport Village nearby.'],
-        ['USS Midway Museum San Diego'], { duration: 'Full day', walking: 'Moderate', weather: { label: 'San Diego weather', href: wx.sd } }),
+      day(4, '21/12', 'Monday, 21/12/2026', 'San Diego: USS Midway and UTC', 'San Diego base',
+        'USS Midway Museum on the downtown waterfront, a quick La Jolla sea lion stop, then shopping and an escape room at Westfield UTC.',
+        [['11:00', 'USS Midway Museum', 'Toured the aircraft carrier on the downtown waterfront.', '✈️'], ['14:00', 'Lunch', 'Around the Embarcadero.', '🍔'], ['15:30', 'La Jolla Cove', 'A short stop to see the sea lions.', '🦭'], ['17:00', 'Westfield UTC', 'Shopping and an escape room.', '🧩']],
+        ['USS Midway has a great free audio tour; allow 2-3 hours.', 'La Jolla Cove: keep your distance from the sea lions.'],
+        ['USS Midway Museum San Diego', 'La Jolla Cove', 'Westfield UTC San Diego'], { duration: 'Full day', walking: 'Moderate', weather: { label: 'San Diego weather', href: wx.sd } }),
 
       day(5, '22/12', 'Tuesday, 22/12/2026', 'SeaWorld San Diego', 'San Diego base',
         'A theme-park day for the kids at SeaWorld San Diego: marine shows, animal exhibits and family rides.',
