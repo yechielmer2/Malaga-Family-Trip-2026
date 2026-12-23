@@ -164,7 +164,7 @@
 
       day(5, '22/12', 'Tuesday, 22/12/2026', 'SeaWorld San Diego', 'San Diego base',
         'A theme-park day for the kids at SeaWorld San Diego: marine shows, animal exhibits and family rides.',
-        [['09:30', 'Arrive at opening', 'Get there early to beat the lines.', '🐬'], ['13:00', 'Lunch in the park', 'A break and some rest.', '🍟'], ['16:00', 'More shows and rides', 'A final loop before heading back.', '🦈'], ['18:00', 'Dinner at In-N-Out Burger', 'Classic California burgers after the park.', '🍔']],
+        [['09:30', 'Arrive at opening', 'Get there early to beat the lines.', '🐬'], ['13:00', 'Lunch in the park', 'A break and some rest.', '🍟'], ['16:00', 'More shows and rides', 'A final loop before heading back.', '🦈'], ['18:00', 'Dinner at In-N-Out Burger', 'Classic California burgers after the park.', '🍔'], ['20:30', 'Evening at home', 'Gil and Gili went out; stayed in with the kids and played games.', '🎲']],
         ['Check the show schedule on arrival and plan around the big shows.', 'Check height/age rules for rides.', 'Entry was free - no cost for the group.'],
         ['SeaWorld San Diego', 'In-N-Out Burger San Diego'], { duration: 'Full day', walking: 'A lot', weather: { label: 'San Diego weather', href: wx.sd } }),
 
