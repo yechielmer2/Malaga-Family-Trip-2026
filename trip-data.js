@@ -170,15 +170,15 @@
 
       day(6, '23/12', 'Wednesday, 23/12/2026', 'San Diego: Mission Bay and escape room', 'San Diego base',
         'A relaxed San Diego day: a picnic at Mission Bay Park and a second escape room.',
-        [['12:30', 'Picnic at Mission Bay Park', 'Lunch and relaxing by the bay.', '🧺'], ['17:00', 'Escape room', 'A second escape room for the group.', '🧩']],
+        [['12:30', 'Picnic at Mission Bay Park', 'Lunch and relaxing by the bay.', '🧺'], ['17:00', 'Escape room', 'A second escape room; Gil and Gili go shopping meanwhile.', '🧩']],
         ['Mission Bay Park has lawns, paths and calm beaches - easy for the kids.'],
         ['Mission Bay Park San Diego'], { duration: 'Full day', walking: 'Moderate', tone: 'sea', weather: { label: 'San Diego weather', href: wx.sd } }),
 
       day(7, '24/12', 'Thursday, 24/12/2026', 'Christmas Eve', 'San Diego - Romano family',
         'Christmas Eve with the Romano family - the family Christmas this year. A relaxed day with a holiday feel, and pack tonight for the early flight tomorrow.',
-        [['11:00', 'Free morning', 'Relaxed family time.', '☕'], ['14:00', 'Holiday prep', 'Help with preparations, last-minute shopping.', '🎄'], ['18:00', 'Christmas Eve', 'A festive dinner with the hosts.', '🕯️'], ['21:00', 'Pack for the road trip', 'Bags ready - the flight to Phoenix is mid-morning tomorrow.', '🧳']],
+        [['10:00', 'Las Americas Premium Outlets', 'Shopping near the border (San Ysidro).', '🛍️'], ['14:00', 'Holiday prep', 'Help with preparations, last-minute shopping.', '🎄'], ['18:00', 'Christmas Eve', 'A festive dinner with the hosts.', '🕯️'], ['21:00', 'Pack for the road trip', 'Bags ready - the flight to Phoenix is mid-morning tomorrow.', '🧳']],
         ['The Dec 25 flight is mid-morning, so Christmas Eve is the main family Christmas - plan the celebration tonight.', 'Pack tonight and arrange small gifts in advance.', 'Return the first rental car in San Diego in the morning before the flight.'],
-        ['San Diego CA'], { duration: 'Family day', walking: 'Optional', badge: 'Holiday', tone: 'gold' }),
+        ['Las Americas Premium Outlets San Ysidro', 'San Diego CA'], { duration: 'Family day', walking: 'Optional', badge: 'Holiday', tone: 'gold' }),
 
       day(8, '25/12', 'Friday, 25/12/2026', 'Christmas Day: fly to Phoenix, drive to Sedona', 'San Diego > fly > Phoenix > Sedona',
         'The road trip begins on Christmas Day: an early goodbye, return the first car, fly to Phoenix, pick up the van, grab groceries and drive to Sedona.',
