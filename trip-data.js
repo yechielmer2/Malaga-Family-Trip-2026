@@ -168,11 +168,11 @@
         ['Check the show schedule on arrival and plan around the big shows.', 'Check height/age rules for rides.', 'Entry was free - no cost for the group.'],
         ['SeaWorld San Diego', 'In-N-Out Burger San Diego'], { duration: 'Full day', walking: 'A lot', weather: { label: 'San Diego weather', href: wx.sd } }),
 
-      day(6, '23/12', 'Wednesday, 23/12/2026', 'Beaches and La Jolla', 'San Diego base',
-        'An easy beach day: La Jolla with the sea lions, and the famous Coronado Beach.',
-        [['10:00', 'La Jolla Cove', 'A beautiful cove with seals and sea lions.', '🦭'], ['13:00', 'Lunch', 'A restaurant with a sea view.', '🦞'], ['15:30', 'Coronado Beach', 'A wide beach with golden sand and a historic hotel.', '🏖️']],
-        ['The sea is cold in December - mostly a beach walk, not swimming.', 'La Jolla: keep your distance from the seals.', 'Parking in Coronado is limited - arrive early.'],
-        ['La Jolla Cove', 'Coronado Beach San Diego'], { duration: 'Full day', walking: 'Moderate', tone: 'sea', weather: { label: 'San Diego weather', href: wx.sd } }),
+      day(6, '23/12', 'Wednesday, 23/12/2026', 'San Diego: Mission Bay and escape room', 'San Diego base',
+        'A relaxed San Diego day: a picnic at Mission Bay Park and a second escape room.',
+        [['12:30', 'Picnic at Mission Bay Park', 'Lunch and relaxing by the bay.', '🧺'], ['17:00', 'Escape room', 'A second escape room for the group.', '🧩']],
+        ['Mission Bay Park has lawns, paths and calm beaches - easy for the kids.'],
+        ['Mission Bay Park San Diego'], { duration: 'Full day', walking: 'Moderate', tone: 'sea', weather: { label: 'San Diego weather', href: wx.sd } }),
 
       day(7, '24/12', 'Thursday, 24/12/2026', 'Christmas Eve', 'San Diego - Romano family',
         'Christmas Eve with the Romano family - the family Christmas this year. A relaxed day with a holiday feel, and pack tonight for the early flight tomorrow.',
