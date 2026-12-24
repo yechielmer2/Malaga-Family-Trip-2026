@@ -170,7 +170,7 @@
 
       day(6, '23/12', 'Wednesday, 23/12/2026', 'San Diego: Mission Bay and escape room', 'San Diego base',
         'A relaxed San Diego day: a picnic at Mission Bay Park and a second escape room.',
-        [['12:30', 'Picnic at Mission Bay Park', 'Lunch and relaxing by the bay.', '🧺'], ['17:00', 'Escape room', 'A second escape room; Gil and Gili go shopping meanwhile.', '🧩']],
+        [['12:30', 'Picnic at Mission Bay Park', 'Lunch and relaxing by the bay.', '🧺'], ['17:00', 'Escape room', 'A second escape room; Gil and Gili go shopping meanwhile.', '🧩'], ['19:00', 'Dinner at Panda Express', 'A quick bite after the escape room.', '🥡'], ['20:30', 'Evening at the Romano family', 'Coffee, apple pie by Gili and roasted marshmallows on the fire pit.', '🔥']],
         ['Mission Bay Park has lawns, paths and calm beaches - easy for the kids.'],
         ['Mission Bay Park San Diego'], { duration: 'Full day', walking: 'Moderate', tone: 'sea', weather: { label: 'San Diego weather', href: wx.sd } }),
 
