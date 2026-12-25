@@ -285,7 +285,7 @@
     sharedExpenses: {
       note: 'Costs shared between the Ganam and Romano families. Each family\'s own flights, insurance and personal costs are not included.',
       items: [
-        { item: 'Alamo van (Phoenix to Las Vegas)', total: '$1,714', paidBy: 'Ganam (on pickup)' },
+        { item: 'Alamo van (Phoenix to Las Vegas)', total: '$1,908', paidBy: 'Ganam (on pickup)' },
         { item: 'Sedona Airbnb (2 nights)', total: '$1,584.17', paidBy: 'Romano' },
         { item: 'AutoCamp Zion (3 nights)', total: '$1,466', paidBy: 'Ganam (on arrival)' },
         { item: 'The Wizard of Oz at Sphere', total: '$1,303.50', paidBy: 'Romano' },
