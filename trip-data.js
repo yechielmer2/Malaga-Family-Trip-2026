@@ -292,10 +292,11 @@
         { item: 'Club Wyndham, Las Vegas (3 nights)', total: '$1,170', paidBy: 'Ganam' },
         { item: 'Page Airbnb (2 nights)', total: '$1,049.40', paidBy: 'Romano' },
         { item: 'Backstreet Boys at Sphere', total: '$936.50', paidBy: 'Romano' },
-        { item: 'Lower Antelope Canyon', total: '$802', paidBy: 'Romano' }
+        { item: 'Lower Antelope Canyon', total: '$802', paidBy: 'Romano' },
+        { item: 'Road-trip groceries', total: '$167', paidBy: 'Ganam' }
       ],
-      total: '$10,219.57',
-      summary: 'Paid so far: Romano $5,675.57, Ganam $4,544 (incl. Zion and the van on site). After the agreed splits, Ganam owes Romano about $493.58 to settle up.'
+      total: '$10,386.57',
+      summary: 'Paid so far: Romano $5,675.57, Ganam $4,711 (incl. Zion, the van and groceries on site). After the agreed splits, Ganam owes Romano about $299.87 to settle up.'
     },
     attractions: [
       { id: 'a-sciencecenter', name: 'California Science Center', category: 'Los Angeles', desc: 'Free science museum in Exposition Park; home of the Space Shuttle Endeavour.', maps: map('California Science Center Los Angeles') },
