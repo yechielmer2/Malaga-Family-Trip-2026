@@ -297,10 +297,11 @@
         { item: 'Escape rooms (x2)', total: '$550', paidBy: 'Ganam' },
         { item: 'Costco (Ganam shopping)', total: '$170', paidBy: 'Romano' },
         { item: 'Sweater for Tom', total: '$120', paidBy: 'Ganam' },
-        { item: 'Ron shoes (Amazon)', total: '$40', paidBy: 'Romano' }
+        { item: 'Ron shoes (Amazon)', total: '$40', paidBy: 'Romano' },
+        { item: 'Safeway Instacart, 26/12/2026', total: '$106.93', paidBy: 'Romano' }
       ],
-      total: '$11,266.57',
-      summary: 'Paid so far: Romano $5,885.57, Ganam $5,381. After the agreed splits, Ganam owes Romano about $299.87 to settle up.'
+      total: '$11,373.50',
+      summary: 'Paid so far: Romano $5,992.50, Ganam $5,381. After the agreed splits, Ganam owes Romano about $353.34 to settle up.'
     },
     attractions: [
       { id: 'a-sciencecenter', name: 'California Science Center', category: 'Los Angeles', desc: 'Free science museum in Exposition Park; home of the Space Shuttle Endeavour.', maps: map('California Science Center Los Angeles') },
