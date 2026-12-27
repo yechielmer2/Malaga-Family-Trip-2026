@@ -295,9 +295,9 @@
         { item: 'Lower Antelope Canyon', total: '$802', paidBy: 'Romano' },
         { item: 'Road-trip groceries', total: '$167', paidBy: 'Ganam' },
         { item: 'Escape rooms (x2)', total: '$550', paidBy: 'Ganam' },
-        { item: 'Costco (Ganam shopping)', total: '$170', paidBy: 'Romano' },
-        { item: 'Sweater for Tom', total: '$120', paidBy: 'Ganam' },
-        { item: 'Ron shoes (Amazon)', total: '$40', paidBy: 'Romano' },
+        { item: 'Costco (Ganam shopping)', total: '$170', paidBy: 'Romano', kind: 'debt' },
+        { item: 'Sweater for Tom', total: '$120', paidBy: 'Ganam', kind: 'debt' },
+        { item: 'Ron shoes (Amazon)', total: '$40', paidBy: 'Romano', kind: 'debt' },
         { item: 'Safeway Instacart, 26/12/2026', total: '$106.93', paidBy: 'Romano' }
       ],
       total: '$11,373.50',
