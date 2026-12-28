@@ -194,7 +194,7 @@
 
       day(10, '27/12', 'Sunday, 27/12/2026', 'Sedona to Page via Flagstaff', 'Sedona > Flagstaff > Sunset Crater > Page',
         'Leave Sedona at checkout and take AZ-179 south and I-17 north to Flagstaff, then continue to Page. Check in at Page from 16:00.',
-        [['10:00', 'Leave the Sedona house', 'Check out by 10:00 with the van packed.', '🧳'], ['10:10', 'BoSa Donuts', 'Donuts and coffee at 7000 AZ-179. About 20 min.', '🍩'], ['10:35', 'Bell Rock Vista', 'See the red rocks and take a short, easy walk. About 15 min. Red Rock Pass is $5 per day.', '🌄'], ['13:00', 'Flagstaff pizza lunch', 'Pizza in Flagstaff.', '🍕'], ['15:30', 'Sunset Crater Volcano', 'Short paved loop through the lava fields. Bring warm layers.', '🌋'], ['17:00', 'Navajo Moenave Dinosaur Tracks', 'Real dinosaur footprints a short walk from the parking area; local guides accept tips.', '🦕'], ['18:30', 'Check in at the Page Airbnb', 'Arrive in Page, drop bags and warm up.', '🏨']],
+        [['10:00', 'Leave the Sedona house', 'Check out by 10:00 with the van packed.', '🧳'], ['10:10', 'BoSa Donuts', 'Donuts and coffee at 7000 AZ-179. About 20 min.', '🍩'], ['10:35', 'Bell Rock Vista', 'See the red rocks and take a short, easy walk. About 15 min. Red Rock Pass is $5 per day.', '🌄'], ['13:00', 'Flagstaff pizza lunch', 'Pizza in Flagstaff.', '🍕'], ['15:30', 'Sunset Crater Volcano', 'Short paved loop through the lava fields. Bring warm layers.', '🌋'], ['17:00', 'Navajo Moenave Dinosaur Tracks', 'Real dinosaur footprints a short walk from the parking area; local guides accept tips.', '🦕'], ['19:30', 'Check in at the Page Airbnb', 'Arrive in Page, drop bags and warm up.', '🏨']],
         ['Highway 89A through Oak Creek Canyon is closed due to flood damage. Take AZ-179 south and I-17 north to Flagstaff.', 'Drive and arrival times are estimates. Allow extra time for parking and getting everyone in and out of the van.', 'Sedonuts in West Sedona is an alternative to BoSa Donuts. It closes at noon or when sold out, and is a detour from this route.', 'Page sits at about 4,300 ft and gets cold after dark.'],
         ['25 White Horse Way Sedona AZ 86351', 'BoSa Donuts 7000 AZ-179 Sedona AZ', 'Bell Rock Vista Sedona AZ', 'Downtown Flagstaff AZ', 'Sunset Crater Volcano', 'Navajo Moenave Dinosaur Tracks Tuba City AZ', '52 Rock Reef Bay Page AZ 86040'], { duration: 'Drive & sightseeing', walking: 'Moderate', badge: 'Road trip', tone: 'clay', weather: { label: 'Page weather', href: wx.page }, places: ['Sedonuts Sedona'] }),
 
@@ -299,10 +299,14 @@
         { item: 'Sweater for Tom', total: '$120', paidBy: 'Ganam', kind: 'debt' },
         { item: 'Ron shoes (Amazon)', total: '$40', paidBy: 'Romano', kind: 'debt' },
         { item: 'Safeway Instacart, 26/12/2026', total: '$106.93', paidBy: 'Romano' },
-        { item: 'Fuel for the van', total: '$69', paidBy: 'Romano' }
+        { item: 'Fuel for the van', total: '$69', paidBy: 'Romano' },
+        { item: 'Groceries, 27/12/2026', total: '$188', paidBy: 'Ganam' },
+        { item: 'Morning donuts (BoSa)', total: '$33', paidBy: 'Ganam' },
+        { item: 'Sunset Crater entry', total: '$25', paidBy: 'Ganam' },
+        { item: 'Dinosaur Tracks tip', total: '$10', paidBy: 'Ganam' }
       ],
-      total: '$11,442.50',
-      summary: 'Paid so far: Romano $6,061.50, Ganam $5,381. After the agreed splits, Ganam owes Romano about $387.84 to settle up.'
+      total: '$11,698.50',
+      summary: 'Paid so far: Romano $6,061.50, Ganam $5,637. After the agreed splits, Ganam owes Romano about $259.84 to settle up.'
     },
     attractions: [
       { id: 'a-sciencecenter', name: 'California Science Center', category: 'Los Angeles', desc: 'Free science museum in Exposition Park; home of the Space Shuttle Endeavour.', maps: map('California Science Center Los Angeles') },
