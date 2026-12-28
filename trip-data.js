@@ -198,11 +198,11 @@
         ['Highway 89A through Oak Creek Canyon is closed due to flood damage. Take AZ-179 south and I-17 north to Flagstaff.', 'Drive and arrival times are estimates. Allow extra time for parking and getting everyone in and out of the van.', 'Sedonuts in West Sedona is an alternative to BoSa Donuts. It closes at noon or when sold out, and is a detour from this route.', 'Page sits at about 4,300 ft and gets cold after dark.'],
         ['25 White Horse Way Sedona AZ 86351', 'BoSa Donuts 7000 AZ-179 Sedona AZ', 'Bell Rock Vista Sedona AZ', 'Downtown Flagstaff AZ', 'Sunset Crater Volcano', 'Navajo Moenave Dinosaur Tracks Tuba City AZ', '52 Rock Reef Bay Page AZ 86040'], { duration: 'Drive & sightseeing', walking: 'Moderate', badge: 'Road trip', tone: 'clay', weather: { label: 'Page weather', href: wx.page }, places: ['Sedonuts Sedona'] }),
 
-      day(11, '28/12', 'Monday, 28/12/2026', 'Page: Antelope Canyon and Lake Powell', 'Page',
-        'A full day in Page: a guided tour of the famous slot canyon, and the views over Lake Powell and Glen Canyon Dam.',
-        [['11:00', 'Lower Antelope Canyon tour', 'Booked guided walk through the glowing slot canyon (Prime, 11:00).', '📸'], ['13:00', 'Lunch at Fiesta Mexicana', 'A warm Mexican lunch in Page.', '🌮'], ['14:00', 'Lake Powell / Glen Canyon Dam', 'Overlooks of the lake and the dam.', '🏞️'], ['16:00', 'Horseshoe Bend', 'About 15 min from the Page house. Walk to the overlook before sunset around 17:15.', '🌅'], ['17:15', 'Easy evening', 'Rest before the drive to Zion.', '🌙']],
+      day(11, '28/12', 'Monday, 28/12/2026', 'Page: Antelope Canyon and Horseshoe Bend', 'Page',
+        'A full day in Page: a guided tour of the famous slot canyon and the view over Horseshoe Bend.',
+        [['11:00', 'Lower Antelope Canyon tour', 'Booked guided walk through the glowing slot canyon (Prime, 11:00).', '📸'], ['13:00', 'Lunch at Fiesta Mexicana', 'A warm Mexican lunch in Page.', '🌮'], ['14:30', 'Horseshoe Bend', 'About 15 min from the Page house; short walk to the overlook.', '🌅'], ['17:15', 'Easy evening', 'Rest before the drive to Zion.', '🌙']],
         ['Lower Antelope Canyon is booked for 11:00 (Prime) - guided tour, five flights of stairs, about an hour. Arrive early.', 'Winter light in the canyon is softer - no beams, but far fewer crowds.', 'Dress warm; mornings are cold in the canyon.', 'Horseshoe Bend is a short walk to a sheer cliff edge with few railings, so hold the kids close. Bring warm layers.'],
-        ['Page AZ', 'Antelope Canyon', 'Lake Powell', 'Horseshoe Bend'], { duration: 'Full day', walking: 'Moderate', tone: 'clay', weather: { label: 'Page weather', href: wx.page }, places: ['Antelope Canyon', 'Lake Powell', 'Glen Canyon Dam'] }),
+        ['Page AZ', 'Antelope Canyon', 'Horseshoe Bend'], { duration: 'Full day', walking: 'Moderate', tone: 'clay', weather: { label: 'Page weather', href: wx.page }, places: ['Antelope Canyon'] }),
 
       day(12, '29/12', 'Tuesday, 29/12/2026', 'Page to Zion', 'Page > Kanab > Zion (Springdale)',
         'A scenic drive west into Utah to Zion, with a stop in the little western town of Kanab, arriving at the park gateway of Springdale for three nights.',
@@ -302,10 +302,11 @@
         { item: 'Fuel for the van', total: '$69', paidBy: 'Romano' },
         { item: 'Groceries, 27/12/2026', total: '$188', paidBy: 'Ganam' },
         { item: 'Morning donuts (BoSa)', total: '$33', paidBy: 'Ganam' },
-        { item: 'Sunset Crater + Dinosaur Tracks', total: '$35', paidBy: 'Ganam' }
+        { item: 'Sunset Crater + Dinosaur Tracks', total: '$35', paidBy: 'Ganam' },
+        { item: 'Lunch at Fiesta Mexicana, 28/12', total: '$246', paidBy: 'Ganam' }
       ],
-      total: '$11,698.50',
-      summary: 'Paid so far: Romano $6,061.50, Ganam $5,637. After the agreed splits, Ganam owes Romano about $259.84 to settle up.'
+      total: '$11,944.50',
+      summary: 'Paid so far: Romano $6,061.50, Ganam $5,883. After the agreed splits, Ganam owes Romano about $136.84 to settle up.'
     },
     attractions: [
       { id: 'a-sciencecenter', name: 'California Science Center', category: 'Los Angeles', desc: 'Free science museum in Exposition Park; home of the Space Shuttle Endeavour.', maps: map('California Science Center Los Angeles') },
