@@ -302,8 +302,7 @@
         { item: 'Fuel for the van', total: '$69', paidBy: 'Romano' },
         { item: 'Groceries, 27/12/2026', total: '$188', paidBy: 'Ganam' },
         { item: 'Morning donuts (BoSa)', total: '$33', paidBy: 'Ganam' },
-        { item: 'Sunset Crater entry', total: '$25', paidBy: 'Ganam' },
-        { item: 'Dinosaur Tracks tip', total: '$10', paidBy: 'Ganam' }
+        { item: 'Sunset Crater + Dinosaur Tracks', total: '$35', paidBy: 'Ganam' }
       ],
       total: '$11,698.50',
       summary: 'Paid so far: Romano $6,061.50, Ganam $5,637. After the agreed splits, Ganam owes Romano about $259.84 to settle up.'
