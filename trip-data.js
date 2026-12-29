@@ -200,7 +200,7 @@
 
       day(11, '28/12', 'Monday, 28/12/2026', 'Page: Antelope Canyon and Horseshoe Bend', 'Page',
         'A full day in Page: a guided tour of the famous slot canyon and the view over Horseshoe Bend.',
-        [['11:00', 'Lower Antelope Canyon tour', 'Booked guided walk through the glowing slot canyon (Prime, 11:00).', '📸'], ['13:00', 'Lunch at Fiesta Mexicana', 'A warm Mexican lunch in Page.', '🌮'], ['14:30', 'Horseshoe Bend', 'About 15 min from the Page house; short walk to the overlook.', '🌅'], ['17:15', 'Easy evening', 'Rest before the drive to Zion.', '🌙']],
+        [['11:00', 'Lower Antelope Canyon tour', 'Booked guided walk through the glowing slot canyon (Prime, 11:00).', '📸'], ['13:00', 'Lunch at Fiesta Mexicana', 'A warm Mexican lunch in Page.', '🌮'], ['14:30', 'Horseshoe Bend', 'About 15 min from the Page house; short walk to the overlook.', '🌅'], ['17:30', 'Fireplace and smores', 'Back at the Page house for a fire and smores.', '🔥']],
         ['Lower Antelope Canyon is booked for 11:00 (Prime) - guided tour, five flights of stairs, about an hour. Arrive early.', 'Winter light in the canyon is softer - no beams, but far fewer crowds.', 'Dress warm; mornings are cold in the canyon.', 'Horseshoe Bend is a short walk to a sheer cliff edge with few railings, so hold the kids close. Bring warm layers.'],
         ['Page AZ', 'Antelope Canyon', 'Horseshoe Bend'], { duration: 'Full day', walking: 'Moderate', tone: 'clay', weather: { label: 'Page weather', href: wx.page }, places: ['Antelope Canyon'] }),
 
@@ -304,10 +304,11 @@
         { item: 'Morning donuts (BoSa)', total: '$33', paidBy: 'Ganam' },
         { item: 'Sunset Crater + Dinosaur Tracks', total: '$35', paidBy: 'Ganam' },
         { item: 'Lunch at Fiesta Mexicana, 28/12', total: '$246', paidBy: 'Ganam' },
-        { item: 'Horseshoe Bend parking', total: '$35', paidBy: 'Ganam' }
+        { item: 'Horseshoe Bend parking', total: '$35', paidBy: 'Ganam' },
+        { item: 'Walmart groceries, 28/12', total: '$88', paidBy: 'Ganam' }
       ],
-      total: '$11,979.50',
-      summary: 'Paid so far: Romano $6,061.50, Ganam $5,918. After the agreed splits, Ganam owes Romano about $119.34 to settle up.'
+      total: '$12,067.50',
+      summary: 'Paid so far: Romano $6,061.50, Ganam $6,006. After the agreed splits, Ganam owes Romano about $75.34 to settle up.'
     },
     attractions: [
       { id: 'a-sciencecenter', name: 'California Science Center', category: 'Los Angeles', desc: 'Free science museum in Exposition Park; home of the Space Shuttle Endeavour.', maps: map('California Science Center Los Angeles') },
