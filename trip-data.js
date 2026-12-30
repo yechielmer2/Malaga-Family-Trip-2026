@@ -305,10 +305,11 @@
         { item: 'Sunset Crater + Dinosaur Tracks', total: '$35', paidBy: 'Ganam' },
         { item: 'Lunch at Fiesta Mexicana, 28/12', total: '$246', paidBy: 'Ganam' },
         { item: 'Horseshoe Bend parking', total: '$35', paidBy: 'Ganam' },
-        { item: 'Walmart groceries, 28/12', total: '$88', paidBy: 'Ganam' }
+        { item: 'Walmart groceries, 28/12', total: '$88', paidBy: 'Ganam' },
+        { item: 'Dinner at Porters (burgers), 29/12', total: '$255', paidBy: 'Ganam' }
       ],
-      total: '$12,067.50',
-      summary: 'Paid so far: Romano $6,061.50, Ganam $6,006. After the agreed splits, Ganam owes Romano about $75.34 to settle up.'
+      total: '$12,322.50',
+      summary: 'Paid so far: Romano $6,061.50, Ganam $6,261. After the agreed splits, Romano owes Ganam about $52.16 to settle up.'
     },
     attractions: [
       { id: 'a-sciencecenter', name: 'California Science Center', category: 'Los Angeles', desc: 'Free science museum in Exposition Park; home of the Space Shuttle Endeavour.', maps: map('California Science Center Los Angeles') },
