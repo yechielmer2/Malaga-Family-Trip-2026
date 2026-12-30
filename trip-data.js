@@ -306,10 +306,11 @@
         { item: 'Lunch at Fiesta Mexicana, 28/12', total: '$246', paidBy: 'Ganam' },
         { item: 'Horseshoe Bend parking', total: '$35', paidBy: 'Ganam' },
         { item: 'Walmart groceries, 28/12', total: '$88', paidBy: 'Ganam' },
-        { item: 'Dinner at Porters (burgers), 29/12', total: '$255', paidBy: 'Ganam' }
+        { item: 'Dinner at Porters (burgers), 29/12', total: '$255', paidBy: 'Ganam' },
+        { item: 'Firewood (fire pit)', total: '$17', paidBy: 'Ganam' }
       ],
-      total: '$12,322.50',
-      summary: 'Paid so far: Romano $7,527.50, Ganam $4,795. After the agreed splits, Ganam owes Romano about $1,413.84 to settle up.'
+      total: '$12,339.50',
+      summary: 'Paid so far: Romano $7,527.50, Ganam $4,812. After the agreed splits, Ganam owes Romano about $1,405.34 to settle up.'
     },
     attractions: [
       { id: 'a-sciencecenter', name: 'California Science Center', category: 'Los Angeles', desc: 'Free science museum in Exposition Park; home of the Space Shuttle Endeavour.', maps: map('California Science Center Los Angeles') },
