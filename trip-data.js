@@ -268,8 +268,8 @@
         { name: 'San Diego', dates: '20/12 - 25/12', note: 'Actual: mild, foggy mornings, brief rain 21/12 (16-22C)', href: wx.sd, coords: [32.72, -117.16], expHigh: 22, expLow: 5 },
         { name: 'Sedona', dates: '25/12 - 27/12', note: 'Actual: cool and clear, cold nights (~15/1C)', href: wx.sedona, coords: [34.87, -111.76], expHigh: 15, expLow: 1 },
         { name: 'Page', dates: '27/12 - 29/12', note: 'Actual: cold high desert, overcast; nights to -4C', href: wx.page, coords: [36.91, -111.46], expHigh: 9, expLow: -4 },
-        { name: 'Zion', dates: '29/12 - 01/01', note: 'Actual 29/12: overcast 14/3C; forecast 30-31/12: overcast, rain on 31 (6-11C)', href: wx.zion, coords: [37.20, -112.99], expHigh: 14, expLow: 3 },
-        { name: 'Las Vegas', dates: '01/01 - 04/01', note: 'Forecast: mild but wet, heavy showers on 01/01 (8-15C)', href: wx.lv, coords: [36.11, -115.17], expHigh: 15, expLow: 8 }
+        { name: 'Zion', dates: '29/12 - 01/01', note: 'Actual 29-30/12: overcast, mild (~14/4C); forecast 31/12: light rain (7-9C)', href: wx.zion, coords: [37.20, -112.99], expHigh: 14, expLow: 4 },
+        { name: 'Las Vegas', dates: '01/01 - 04/01', note: 'Forecast: cool and wet, showers 01-02/01 (7-13C)', href: wx.lv, coords: [36.11, -115.17], expHigh: 13, expLow: 7 }
       ]
     },
     documents: [
