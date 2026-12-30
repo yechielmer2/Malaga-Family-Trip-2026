@@ -287,7 +287,7 @@
       items: [
         { item: 'Alamo van (Phoenix to Las Vegas)', total: '$1,908', paidBy: 'Ganam (on pickup)' },
         { item: 'Sedona Airbnb (2 nights)', total: '$1,584.17', paidBy: 'Romano' },
-        { item: 'AutoCamp Zion (3 nights)', total: '$1,466', paidBy: 'Ganam (on arrival)' },
+        { item: 'AutoCamp Zion (3 nights)', total: '$1,466', paidBy: 'Romano' },
         { item: 'The Wizard of Oz at Sphere', total: '$1,303.50', paidBy: 'Romano' },
         { item: 'Club Wyndham, Las Vegas (3 nights)', total: '$1,170', paidBy: 'Ganam' },
         { item: 'Page Airbnb (2 nights)', total: '$1,049.40', paidBy: 'Romano' },
@@ -309,7 +309,7 @@
         { item: 'Dinner at Porters (burgers), 29/12', total: '$255', paidBy: 'Ganam' }
       ],
       total: '$12,322.50',
-      summary: 'Paid so far: Romano $6,061.50, Ganam $6,261. After the agreed splits, Romano owes Ganam about $52.16 to settle up.'
+      summary: 'Paid so far: Romano $7,527.50, Ganam $4,795. After the agreed splits, Ganam owes Romano about $1,413.84 to settle up.'
     },
     attractions: [
       { id: 'a-sciencecenter', name: 'California Science Center', category: 'Los Angeles', desc: 'Free science museum in Exposition Park; home of the Space Shuttle Endeavour.', maps: map('California Science Center Los Angeles') },
