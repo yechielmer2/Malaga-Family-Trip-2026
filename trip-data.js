@@ -218,9 +218,9 @@
 
       day(14, '31/12', 'Thursday, 31/12/2026', 'Zion and New Year\'s Eve', 'Zion (Springdale)',
         'A second, relaxed day around Zion and Springdale, then a low-key New Year\'s Eve with the families.',
-        [['09:30', 'Easy morning', 'A short trail or the Pa\'rus Trail by the river.', '🌲'], ['12:00', 'Early lunch, then drive to St. George', 'Leave AutoCamp by about 12:55 - about 40 min to St. George via SR-9 and I-15.', '🚐'], ['13:45', 'Escape room: Mission: Deep Cover (booked)', 'Escapism, 250 Red Cliffs Dr #11, St. George. Submarine room, private, 60 min. 4 adults booked, the 4 kids join free. Arrive 5 min early.', '🔐'], ['15:00', 'Free afternoon', 'Red Cliffs Mall or a rest back at camp.', '😌'], ['19:00', 'New Year\'s Eve in Springdale', 'A quiet, cozy New Year with the families.', '🎆']],
+        [['10:00', 'Breakfast at AutoCamp', 'Relaxed breakfast, 10:00-11:00. No morning trail today.', '🍳'], ['12:00', 'Early lunch, then drive to St. George', 'Leave AutoCamp by about 12:55 - about 40 min to St. George via SR-9 and I-15.', '🚐'], ['13:45', 'Escape room: Mission: Deep Cover (booked)', 'Escapism, 250 Red Cliffs Dr #11, St. George. Submarine room, private, 60 min. 4 adults booked, the 4 kids join free. Arrive 5 min early.', '🔐'], ['15:00', 'Free afternoon', 'Red Cliffs Mall or a rest back at camp.', '😌'], ['19:00', 'New Year\'s Eve in Springdale', 'A quiet, cozy New Year with the families.', '🎆']],
         ['A low-key New Year in Springdale is far easier with young kids than the Vegas Strip at midnight.', 'A good day to go at the kids\' pace after the driving days.', 'Check which restaurants need a New Year\'s Eve reservation.', 'Escape room: sign the waivers from the confirmation email ahead of time (a parent signs for each kid). No photos inside the room; late time is deducted.'],
-        ['Zion National Park Springdale', 'Escapism Room Escape Games St George', 'Springdale UT'], { duration: 'Full day', walking: 'Light to moderate', badge: 'New Year', tone: 'gold', weather: { label: 'Zion weather', href: wx.zion }, places: ['Pa\'rus Trail Zion'] }),
+        ['Zion National Park Springdale', 'Escapism Room Escape Games St George', 'Springdale UT'], { duration: 'Full day', walking: 'Light to moderate', badge: 'New Year', tone: 'gold', weather: { label: 'Zion weather', href: wx.zion }, places: [] }),
 
       day(15, '01/01', 'Friday, 01/01/2027', 'Zion to Las Vegas - check in + Sphere', 'Zion (Springdale) > Las Vegas',
         'New Year\'s Day: drive from Zion to Las Vegas (about 2.75 hours), check in to Club Wyndham Grand Desert (from 16:00), and an evening that includes Backstreet Boys at Sphere for two of the adults.',
@@ -307,12 +307,11 @@
         { item: 'Horseshoe Bend parking', total: '$35', paidBy: 'Ganam' },
         { item: 'Walmart groceries, 28/12', total: '$88', paidBy: 'Ganam' },
         { item: 'Dinner at Porters (burgers), 29/12', total: '$255', paidBy: 'Ganam' },
-        { item: 'Firewood (fire pit)', total: '$17', paidBy: 'Ganam' },
         { item: 'Smiths Instacart, 30/12/2026', total: '$130.33', paidBy: 'Romano' },
         { item: 'Escapism escape room, 31/12/2026', total: '$128.06', paidBy: 'Romano' }
       ],
-      total: '$12,597.89',
-      summary: 'Paid so far: Romano $7,785.89, Ganam $4,812. After the agreed splits, Ganam owes Romano about $1,534.54 to settle up.'
+      total: '$12,580.89',
+      summary: 'Paid so far: Romano $7,785.89, Ganam $4,795. After the agreed splits, Ganam owes Romano about $1,543.04 to settle up.'
     },
     attractions: [
       { id: 'a-sciencecenter', name: 'California Science Center', category: 'Los Angeles', desc: 'Free science museum in Exposition Park; home of the Space Shuttle Endeavour.', maps: map('California Science Center Los Angeles') },
