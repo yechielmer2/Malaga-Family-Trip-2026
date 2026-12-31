@@ -308,10 +308,11 @@
         { item: 'Walmart groceries, 28/12', total: '$88', paidBy: 'Ganam' },
         { item: 'Dinner at Porters (burgers), 29/12', total: '$255', paidBy: 'Ganam' },
         { item: 'Smiths Instacart, 30/12/2026', total: '$130.33', paidBy: 'Romano' },
-        { item: 'Escapism escape room, 31/12/2026', total: '$128.06', paidBy: 'Romano' }
+        { item: 'Escapism escape room, 31/12/2026', total: '$128.06', paidBy: 'Romano' },
+        { item: 'Fuel for the van (31/12)', total: '$82', paidBy: 'Ganam' }
       ],
-      total: '$12,580.89',
-      summary: 'Paid so far: Romano $7,785.89, Ganam $4,795. After the agreed splits, Ganam owes Romano about $1,543.04 to settle up.'
+      total: '$12,662.89',
+      summary: 'Paid so far: Romano $7,785.89, Ganam $4,877. After the agreed splits, Ganam owes Romano about $1,502.04 to settle up.'
     },
     attractions: [
       { id: 'a-sciencecenter', name: 'California Science Center', category: 'Los Angeles', desc: 'Free science museum in Exposition Park; home of the Space Shuttle Endeavour.', maps: map('California Science Center Los Angeles') },
