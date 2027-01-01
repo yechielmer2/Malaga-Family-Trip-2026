@@ -235,10 +235,10 @@
         ['Sphere Las Vegas', 'Las Vegas Strip', 'Valley of Fire State Park'], { duration: 'Show + afternoon', walking: 'Moderate', tone: 'gold', weather: { label: 'Las Vegas weather', href: wx.lv }, places: ['Sphere Las Vegas', 'Valley of Fire State Park', 'Hoover Dam'] }),
 
       day(17, '03/01', 'Sunday, 03/01/2027', 'Las Vegas: last day', 'Las Vegas',
-        'A last full day in Vegas: a show, outlet shopping and packing for tomorrow\'s flight.',
-        [['10:00', 'Free morning', 'Pool / rest.', '🏊'], ['13:00', 'Outlets', 'Shopping at the Las Vegas North/South Premium Outlets.', '🛍️'], ['18:00', 'Evening show', 'A family-friendly show on the Strip.', '🎭'], ['21:00', 'Packing', 'Prep for the early flight.', '🧳']],
+        'A last full day in Vegas: the Museum of Ice Cream at AREA15, outlet shopping, an evening show and packing for tomorrow\'s flight.',
+        [['10:00', 'Museum of Ice Cream at AREA15 (booked)', 'AREA15, Zone 2 - The Terminals, 3072 Rigel Ave, Building 170. Timed entry at 10:00.', '🍦'], ['13:00', 'Outlets', 'Shopping at the Las Vegas North/South Premium Outlets.', '🛍️'], ['18:00', 'Evening show', 'A family-friendly show on the Strip.', '🎭'], ['21:00', 'Packing', 'Prep for the early flight.', '🧳']],
         ['Family-friendly shows: Cirque du Soleil, magic shows.', 'Book show tickets ahead.', 'Pack and refuel the van tonight - the flight is early.'],
-        ['Las Vegas Strip', 'Las Vegas North Premium Outlets'], { duration: 'Full day', walking: 'Moderate', tone: 'gold', weather: { label: 'Las Vegas weather', href: wx.lv } }),
+        ['Museum of Ice Cream Las Vegas', 'Las Vegas Strip', 'Las Vegas North Premium Outlets'], { duration: 'Full day', walking: 'Moderate', tone: 'gold', weather: { label: 'Las Vegas weather', href: wx.lv } }),
 
       day(18, '04/01', 'Monday, 04/01/2027', 'Flying home', 'Las Vegas > Los Angeles > Tel Aviv',
         'Return day: drop the van in Vegas, an internal flight to Los Angeles, and a direct flight to Tel Aviv.',
