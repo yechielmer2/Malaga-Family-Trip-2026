@@ -310,10 +310,11 @@
         { item: 'Smiths Instacart, 30/12/2026', total: '$130.33', paidBy: 'Romano' },
         { item: 'Escapism escape room, 31/12/2026', total: '$128.06', paidBy: 'Romano' },
         { item: 'Fuel for the van (31/12)', total: '$82', paidBy: 'Ganam' },
-        { item: 'Water and firewood (31/12)', total: '$33', paidBy: 'Ganam' }
+        { item: 'Water and firewood (31/12)', total: '$33', paidBy: 'Ganam' },
+        { item: 'Museum of Ice Cream (AREA15)', total: '$432', paidBy: 'Ganam' }
       ],
-      total: '$12,695.89',
-      summary: 'Paid so far: Romano $7,785.89, Ganam $4,910. After the agreed splits, Ganam owes Romano about $1,485.54 to settle up.'
+      total: '$13,127.89',
+      summary: 'Paid so far: Romano $7,785.89, Ganam $5,342. After the agreed splits, Ganam owes Romano about $1,269.54 to settle up.'
     },
     attractions: [
       { id: 'a-sciencecenter', name: 'California Science Center', category: 'Los Angeles', desc: 'Free science museum in Exposition Park; home of the Space Shuttle Endeavour.', maps: map('California Science Center Los Angeles') },
