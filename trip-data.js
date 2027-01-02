@@ -313,10 +313,11 @@
         { item: 'Water and firewood (31/12)', total: '$33', paidBy: 'Ganam' },
         { item: 'Museum of Ice Cream (AREA15)', total: '$432', paidBy: 'Ganam' },
         { item: 'Valley of Fire entrance', total: '$18', paidBy: 'Ganam' },
-        { item: 'Rainforest Cafe lunch (01/01)', total: '$220', paidBy: 'Ganam' }
+        { item: 'Rainforest Cafe lunch (01/01)', total: '$220', paidBy: 'Ganam' },
+        { item: 'Parking at Rainforest Cafe', total: '$25', paidBy: 'Ganam' }
       ],
-      total: '$13,365.89',
-      summary: 'Paid so far: Romano $7,785.89, Ganam $5,580. After the agreed splits, Ganam owes Romano about $1,150.54 to settle up.'
+      total: '$13,390.89',
+      summary: 'Paid so far: Romano $7,785.89, Ganam $5,605. After the agreed splits, Ganam owes Romano about $1,138.04 to settle up.'
     },
     attractions: [
       { id: 'a-sciencecenter', name: 'California Science Center', category: 'Los Angeles', desc: 'Free science museum in Exposition Park; home of the Space Shuttle Endeavour.', maps: map('California Science Center Los Angeles') },
